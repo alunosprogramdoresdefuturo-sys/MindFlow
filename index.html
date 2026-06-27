@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MindCare - Saúde Mental</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- LOGIN -->
+
+    <div id="login-screen">
+
+        <div class="login-container">
+
+            <div class="logo-area">
+
+                <i class="fa-solid fa-seedling"></i>
+
+                <h1>MindCare</h1>
+
+                <p>Cuidando da sua mente todos os dias.</p>
+
+            </div>
+
+            <form class="login-form">
+
+                <input type="email" placeholder="E-mail">
+
+                <input type="password" placeholder="Senha">
+
+                <button type="button" onclick="entrarSistema()">
+                    Entrar
+                </button>
+
+                <a href="#">Esqueceu sua senha?</a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- SISTEMA -->
+
+    <div id="app">
+
+        <!-- MENU -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-seedling"></i>
+
+                <h2>MindCare</h2>
+
+            </div>
+
+            <ul>
+
+                <li onclick="mostrarPagina('inicio')">
+                    <i class="fa-solid fa-house"></i>
+                    Início
+                </li>
+
+                <li onclick="mostrarPagina('dicas')">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    Dicas
+                </li>
+
+                <li onclick="mostrarPagina('desenvolvimento')">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Desenvolvimento
+                </li>
+
+                <li onclick="mostrarPagina('diario')">
+                    <i class="fa-solid fa-book"></i>
+                    Diário
+                </li>
+
+                <li onclick="mostrarPagina('exercicios')">
+                    <i class="fa-solid fa-heart"></i>
+                    Exercícios
+                </li>
+
+                <li onclick="mostrarPagina('comunidade')">
+                    <i class="fa-solid fa-users"></i>
+                    Comunidade
+                </li>
+
+                <li onclick="mostrarPagina('recursos')">
+                    <i class="fa-solid fa-life-ring"></i>
+                    Recursos
+                </li>
+
+                <li onclick="mostrarPagina('configuracoes')">
+                    <i class="fa-solid fa-gear"></i>
+                    Configurações
+                </li>
+
+            </ul>
+
+        </aside>
+
+        <!-- CONTEÚDO -->
+
+        <main class="content">
+
+            <!-- TOPO -->
+
+            <header class="topbar">
+
+                <h1>Bem-vinda, Millyh 🌿</h1>
+
+                <div class="top-icons">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <i class="fa-solid fa-user"></i>
+
+                </div>
+
+            </header>
+
+            <!-- INÍCIO -->
+
+            <section id="inicio" class="pagina ativa">
+
+                <div class="hero">
+
+                    <div class="hero-text">
+
+                        <h2>Sua saúde mental importa todos os dias.</h2>
+
+                        <p>
+                            Pequenas ações podem transformar sua vida.
+                        </p>
+
+                        <button>Começar Agora</button>
+
+                    </div>
+
+                    <div class="hero-image">
+
+                        <img src="https://cdn-icons-png.flaticon.com/512/4086/4086679.png">
+
+                    </div>
+
+                </div>
+
+                <!-- RESUMO -->
+
+                <div class="cards-grid">
+
+                    <div class="card">
+                        <span>😊</span>
+                        <h3>Humor</h3>
+                        <p>Bem</p>
+                    </div>
+
+                    <div class="card">
+                        <span>📖</span>
+                        <h3>Diário</h3>
+                        <p>3 registros</p>
+                    </div>
+
+                    <div class="card">
+                        <span>🧘</span>
+                        <h3>Exercícios</h3>
+                        <p>2 realizados</p>
+                    </div>
+
+                    <div class="card">
+                        <span>🌙</span>
+                        <h3>Sono</h3>
+                        <p>7h 20min</p>
+                    </div>
+
+                </div>
+
+       <div class="grid-layout-two-columns" style="margin-top: 2rem;">
+    
+    <div class="quick-journal-card tracking-card">
+        <div class="section-title">
+            <h3><span class="qa-icon m-color" style="display:inline-flex; width:30px; height:30px; font-size:1rem; margin:0;">🧠</span> Como você está se sentindo hoje?</h3>
+        </div>
+        <div class="mood-selector-container">
+            <button class="mood-btn excelente">🤩 Excelente</button>
+            <button class="mood-btn bom">blessed 😊 Bom</button>
+            <button class="mood-btn normal">😐 Normal</button>
+            <button class="mood-btn triste">😢 Triste</button>
+            <button class="mood-btn ansioso">😰 Ansioso</button>
+        </div>
+    </div>
+
+    <div class="quick-journal-card tracking-card">
+        <div class="section-title">
+            <h3><span class="qa-icon p-color" style="display:inline-flex; width:30px; height:30px; font-size:1rem; margin:0;">🎯</span> Meta de Hoje</h3>
+        </div>
+        <div class="meta-content">
+            <p class="meta-text">Reserve 10 minutos para meditação.</p>
+            
+            <div class="progress-bar-wrapper">
+                <div class="progress-bar-fill" style="width: 60%;">60% concluído</div>
+            </div>
+            
+            <div class="evolucao-semana" style="margin-top: 1.2rem;">
+                <h4>Evolução da Semana</h4>
+                <p style="font-size: 0.88rem; color: #7d6b8f; margin-top: 0.2rem;">Você completou 4 de 7 dias programados!</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<div class="goal-card">
+    <h2>Meta de Hoje</h2>
+    <p>Reserve 10 minutos para meditação.</p>
+
+    <div class="progress-bar">
+        <div class="progress"></div>
+    </div>
+
+    <span>60% concluído</span>
+</div>
+
+<div class="weekly-progress">
+    <h2>Evolução da Semana</h2>
+
+    <canvas id="graficoInicio"></canvas>
+</div>
+
+                <!-- RECOMENDAÇÕES -->
+
+                <h2 class="section-title">
+                    Recomendado para você
+                </h2>
+
+                <div class="recommend-grid">
+
+                    <div class="recommend-card">
+                        <h3>Respiração Consciente</h3>
+                        <p>5 minutos</p>
+                    </div>
+
+                    <div class="recommend-card">
+                        <h3>Gratidão Diária</h3>
+                        <p>3 minutos</p>
+                    </div>
+
+                    <div class="recommend-card">
+                        <h3>Meditação Inicial</h3>
+                        <p>10 minutos</p>
+                    </div>
+
+                    <div class="recommend-card">
+                        <h3>Alongamento Relaxante</h3>
+                        <p>7 minutos</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- DICAS -->
+
+            <section id="dicas" class="pagina">
+
+                <h1>Dicas para uma mente mais leve</h1>
+
+                <div class="tips-container">
+
+                    <div class="tip-card">
+                        <h3>Controle da Ansiedade</h3>
+                        <p>
+                            Respire profundamente por alguns minutos.
+                        </p>
+                    </div>
+
+                    <div class="tip-card">
+                        <h3>Melhore o Sono</h3>
+                        <p>
+                            Evite telas antes de dormir.
+                        </p>
+                    </div>
+
+                    <div class="tip-card">
+                        <h3>Autocuidado</h3>
+                        <p>
+                            Reserve um tempo para você.
+                        </p>
+                    </div>
+
+                    <div class="tip-card">
+                        <h3>Pratique Gratidão</h3>
+                        <p>
+                            Escreva três coisas boas do dia.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- DESENVOLVIMENTO -->
+
+            <section id="desenvolvimento" class="pagina">
+
+                <h1>Seu Desenvolvimento</h1>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <h2>7.8</h2>
+                        <p>Humor Médio</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h2>18</h2>
+                        <p>Exercícios</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h2>12</h2>
+                        <p>Dias de Diário</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h2>5h</h2>
+                        <p>Meditação</p>
+                    </div>
+
+                </div>
+
+                <div class="chart-area">
+
+                    <canvas id="graficoHumor"></canvas>
+
+                </div>
+
+            </section>
+
+            <!-- DIÁRIO -->
+
+            <section id="diario" class="pagina">
+
+                <h1>Diário Pessoal</h1>
+
+                <textarea
+                    id="entradaDiario"
+                    placeholder="Como você está se sentindo hoje?">
+                </textarea>
+
+                <button class="save-btn"
+                    onclick="salvarDiario()">
+                    Salvar Entrada
+                </button>
+
+                <div id="listaDiario"></div>
+
+            </section>
+
+            <!-- EXERCÍCIOS -->
+
+            <section id="exercicios" class="pagina">
+
+                <h1>Respiração 4-7-8</h1>
+
+                <div class="breathing-card">
+
+                    <h2 id="contadorRespiracao">
+                        4
+                    </h2>
+
+                    <button onclick="iniciarRespiracao()">
+                        Iniciar Exercício
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- COMUNIDADE -->
+
+            <section id="comunidade" class="pagina">
+
+                <h1>Comunidade</h1>
+
+                <div class="community-card">
+
+                    <h3>
+                        Você não está sozinho(a)
+                    </h3>
+
+                    <p>
+                        Compartilhe experiências e receba apoio.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- RECURSOS -->
+
+            <section id="recursos" class="pagina">
+
+                <h1>Recursos de Ajuda</h1>
+
+                <div class="resource-card">
+                    CVV - 188
+                </div>
+
+                <div class="resource-card">
+                    Psicólogos Próximos
+                </div>
+
+                <div class="resource-card">
+                    Conteúdos Educativos
+                </div>
+
+            </section>
+
+            <!-- CONFIGURAÇÕES -->
+
+            <section id="configuracoes" class="pagina">
+
+                <h1>Configurações</h1>
+
+                <div class="settings-card">
+
+                    <label>
+
+                        Nome
+
+                        <input type="text"
+                            value="Millyh">
+
+                    </label>
+
+                    <label>
+
+                        E-mail
+
+                        <input type="email"
+                            value="usuario@email.com">
+
+                    </label>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+

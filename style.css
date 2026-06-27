@@ -1,0 +1,489 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7f4;
+}
+
+/* =========================
+   LOGIN
+========================= */
+
+#login-screen{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#dfeee5,#f7f9f6);
+}
+
+.login-container{
+    width:400px;
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.logo-area{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.logo-area i{
+    font-size:50px;
+    color:#2d6a4f;
+}
+
+.logo-area h1{
+    color:#2d6a4f;
+    margin-top:10px;
+}
+
+.login-form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.login-form input{
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:12px;
+}
+
+.login-form button{
+    padding:15px;
+    background:#2d6a4f;
+    color:white;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-form button:hover{
+    background:#1f5d4a;
+}
+
+/* =========================
+   APP
+========================= */
+
+#app{
+    display:none;
+    height:100vh;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar{
+    width:260px;
+    background:#1f5d4a;
+    color:white;
+    padding:25px;
+    overflow:auto;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:40px;
+}
+
+.logo i{
+    font-size:28px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.sidebar li:hover{
+    background:#2d6a4f;
+}
+
+.sidebar li i{
+    margin-right:10px;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.content{
+    flex:1;
+    overflow-y:auto;
+    padding:30px;
+}
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.top-icons{
+    display:flex;
+    gap:20px;
+    font-size:22px;
+}
+
+.pagina{
+    display:none;
+}
+
+.ativa{
+    display:block;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    background:white;
+    border-radius:25px;
+    padding:30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.hero-text h2{
+    font-size:32px;
+    color:#234;
+    margin-bottom:10px;
+}
+
+.hero-text p{
+    margin-bottom:20px;
+}
+
+.hero button{
+    padding:14px 25px;
+    border:none;
+    border-radius:12px;
+    background:#2d6a4f;
+    color:white;
+    cursor:pointer;
+}
+
+.hero-image img{
+    width:280px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.cards-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-top:25px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+.card span{
+    font-size:40px;
+}
+
+.card h3{
+    margin:10px 0;
+}
+
+/* =========================
+   RECOMENDADOS
+========================= */
+
+.section-title{
+    margin-top:40px;
+    margin-bottom:20px;
+}
+
+.recommend-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.recommend-card{
+    background:linear-gradient(135deg,#7c6dc9,#5f4cb5);
+    color:white;
+    padding:25px;
+    border-radius:20px;
+}
+
+/* =========================
+   DICAS
+========================= */
+
+.tips-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.tip-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+}
+
+/* =========================
+   DESENVOLVIMENTO
+========================= */
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.stat-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.chart-area{
+    margin-top:30px;
+    background:white;
+    padding:20px;
+    border-radius:20px;
+}
+
+/* =========================
+   DIÁRIO
+========================= */
+
+#entradaDiario{
+    width:100%;
+    height:220px;
+    padding:20px;
+    border:none;
+    border-radius:20px;
+    margin-top:20px;
+}
+
+.save-btn{
+    margin-top:15px;
+    padding:14px 25px;
+    border:none;
+    border-radius:12px;
+    background:#2d6a4f;
+    color:white;
+    cursor:pointer;
+}
+
+.diario-item{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-top:15px;
+}
+
+/* =========================
+   EXERCÍCIOS
+========================= */
+
+.breathing-card{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+}
+
+#contadorRespiracao{
+    font-size:90px;
+    color:#2d6a4f;
+    margin-bottom:20px;
+}
+
+.breathing-card button{
+    padding:15px 30px;
+    border:none;
+    border-radius:12px;
+    background:#2d6a4f;
+    color:white;
+}
+
+/* =========================
+   COMUNIDADE
+========================= */
+
+.community-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+}
+
+/* =========================
+   RECURSOS
+========================= */
+
+.resource-card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+/* =========================
+   CONFIGURAÇÕES
+========================= */
+
+.settings-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+}
+
+.settings-card label{
+    display:block;
+    margin-bottom:20px;
+}
+
+.settings-card input{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media(max-width:900px){
+
+    .sidebar{
+        width:90px;
+    }
+
+    .sidebar h2{
+        display:none;
+    }
+
+    .sidebar li{
+        text-align:center;
+    }
+
+    .sidebar li i{
+        margin-right:0;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-image img{
+        width:200px;
+        margin-top:20px;
+    }
+
+}
+
+/* Container de Alinhamento dos Cartões inferiores */
+.tracking-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 200px;
+}
+
+/* Seletor de Humor em Botões Coloridos */
+.mood-selector-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.mood-btn {
+    border: 1px solid #ebdff7;
+    background: #ffffff;
+    padding: 0.6rem 1rem;
+    border-radius: 14px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #443850;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Cores suaves e chamativas ao passar o mouse em cada humor */
+.mood-btn.excelente:hover { background: #ffeaa7; border-color: #f1c40f; }
+.mood-btn.bom:hover { background: #e3fcef; border-color: #2ecc71; }
+.mood-btn.normal:hover { background: #f1ebfc; border-color: #8c52ff; }
+.mood-btn.triste:hover { background: #e3f1fc; border-color: #3498db; }
+.mood-btn.ansioso:hover { background: #fce3ec; border-color: #e84393; }
+
+/* Texto da Meta */
+.meta-text {
+    font-size: 1rem;
+    color: #513b63;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    margin-bottom: 0.8rem;
+}
+
+/* Barra de Progresso Estilizada */
+.progress-bar-wrapper {
+    background: #f1ebfc;
+    border-radius: 20px;
+    width: 100%;
+    overflow: hidden;
+    height: 24px;
+    border: 1px solid #ebdff7;
+}
+
+.progress-bar-fill {
+    background: linear-gradient(90deg, #8c52ff, #a875ff);
+    color: white;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+/* Ajuste fino para títulos da evolução */
+.evolucao-semana h4 {
+    font-size: 0.95rem;
+    color: #311d43;
+    font-weight: 600;
+}
